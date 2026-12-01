@@ -60,8 +60,18 @@
     "enabled": false
   },
   {
+    "name": "Jadeiin/FnDepot",
+    "url": "https://raw.githubusercontent.com/Jadeiin/FnDepot/refs/heads/main/fnpack.json",
+    "enabled": false
+  },
+  {
     "name": "KKKK987/FnDepot",
     "url": "https://raw.githubusercontent.com/KKKK987/FnDepot/refs/heads/main/fnpack.json",
+    "enabled": false
+  },
+  {
+    "name": "Kasbuky-sudo/FnDepot",
+    "url": "https://raw.githubusercontent.com/Kasbuky-sudo/FnDepot/refs/heads/main/fnpack.json",
     "enabled": false
   },
   {
@@ -132,6 +142,11 @@
   {
     "name": "disagon01/x.erp",
     "url": "https://raw.githubusercontent.com/disagon01/x.erp/refs/heads/main/fnpack.json",
+    "enabled": false
+  },
+  {
+    "name": "fangfuzha/FnDepot",
+    "url": "https://raw.githubusercontent.com/fangfuzha/FnDepot/refs/heads/main/fnpack.json",
     "enabled": false
   },
   {
@@ -257,6 +272,11 @@
   {
     "name": "shuangji66/FnDepot",
     "url": "https://raw.githubusercontent.com/shuangji66/FnDepot/refs/heads/main/fnpack.json",
+    "enabled": false
+  },
+  {
+    "name": "sinoquan/FnDepot",
+    "url": "https://raw.githubusercontent.com/sinoquan/FnDepot/refs/heads/main/fnpack.json",
     "enabled": false
   },
   {
