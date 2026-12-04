@@ -2350,5 +2350,12 @@
     "name": "fnOS-x86_64",
     "url": "http://thunder.liveupdate.fnnas.com:8080/x86_64/trim/fnos_Mainland-PE_x86_1.2.1011_3121.iso",
     "version": "1.2.1011"
+  },
+  {
+    "arch": "x86_64",
+    "hash": "c8c966349679fc245803ab06e2741b07",
+    "name": "fnOS-x86_64",
+    "url": "http://thunder.liveupdate.fnnas.com:8080/x86_64/trim/fnos_Mainland-PE_x86_1.2.1202_3296.iso",
+    "version": "1.2.1202"
   }
 ]
