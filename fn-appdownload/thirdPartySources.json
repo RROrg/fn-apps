@@ -50,11 +50,6 @@
     "enabled": false
   },
   {
-    "name": "Hxido-RXM/FnDepot",
-    "url": "https://raw.githubusercontent.com/Hxido-RXM/FnDepot/refs/heads/main/fnpack.json",
-    "enabled": false
-  },
-  {
     "name": "JackLu2025/FnDepot",
     "url": "https://raw.githubusercontent.com/JackLu2025/FnDepot/refs/heads/main/fnpack.json",
     "enabled": false
@@ -192,6 +187,11 @@
   {
     "name": "iqiuzixuan/fnmonitor",
     "url": "https://raw.githubusercontent.com/iqiuzixuan/fnmonitor/refs/heads/main/fnpack.json",
+    "enabled": false
+  },
+  {
+    "name": "jia070310/lemon-music",
+    "url": "https://raw.githubusercontent.com/jia070310/lemon-music/refs/heads/main/fnpack.json",
     "enabled": false
   },
   {
