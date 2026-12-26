@@ -10,6 +10,11 @@
     "enabled": false
   },
   {
+    "name": "839042890/fnmusic-kugou-pro",
+    "url": "https://raw.githubusercontent.com/839042890/fnmusic-kugou-pro/refs/heads/main/fnpack.json",
+    "enabled": false
+  },
+  {
     "name": "Brian099/FnDepot",
     "url": "https://raw.githubusercontent.com/Brian099/FnDepot/refs/heads/main/fnpack.json",
     "enabled": false
@@ -262,6 +267,11 @@
   {
     "name": "narrator-z/FnDepot",
     "url": "https://raw.githubusercontent.com/narrator-z/FnDepot/refs/heads/main/fnpack.json",
+    "enabled": false
+  },
+  {
+    "name": "oneness0/ofterm",
+    "url": "https://raw.githubusercontent.com/oneness0/ofterm/refs/heads/main/fnpack.json",
     "enabled": false
   },
   {
